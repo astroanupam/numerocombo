@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NUMEROSUTRAS – The Human Code | Course Launch Academy</title>
+<meta name="description" content="Interactive 10-module launch strategy for the NUMEROSUTRAS Advanced Combo.">
+<meta name="theme-color" content="#0d0c0b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="Open course menu">☰</button>
+  <div class="brand" onclick="go('home')">NUMEROSUTRAS<small>THE HUMAN CODE · LAUNCH ACADEMY</small></div>
+  <div class="prog"><div class="lbl"><span>Course progress</span><span id="progTxt">0%</span></div><div class="bar"><i id="progBar"></i></div></div>
+</header>
+<div class="wrap">
+  <aside id="side"></aside>
+  <main id="main"></main>
+</div>
+<div class="toast" id="toast">Copied</div>
+
+<script src="js/data-courses.js"></script>
+<script src="js/data-modules-1-5.js"></script>
+<script src="js/data-modules-6-10.js"></script>
+<script src="js/master-prompt.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

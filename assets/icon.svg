@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0d0c0b"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#8a6a3f" stroke-width="6"/>
+  <circle cx="256" cy="256" r="160" fill="none" stroke="#c9a45c" stroke-width="2" stroke-dasharray="4 10"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="150" font-weight="700" fill="#e2c48a">N</text>
+  <text x="256" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="8" fill="#c9a45c">HUMAN CODE</text>
+</svg>

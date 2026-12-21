@@ -1,0 +1,13 @@
+{
+  "name": "NUMEROSUTRAS – The Human Code Launch Academy",
+  "short_name": "Human Code",
+  "description": "Interactive 10-module launch strategy for the NUMEROSUTRAS Advanced Combo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0c0b",
+  "theme_color": "#0d0c0b",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
